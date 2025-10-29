@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    font-family: 'poppins', sans-serif;
+    background-image: url('https://wallpapers.com/images/high/pink-blue-1920-x-1160-background-u7sx6cntrzqa8ism.webp');
+    
+
+}
+.overlay {
+  background: rgba(0, 0, 0, 0.4);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.content{
+    text-align: center;
+    color: rgba(255, 255, 255, 0.908);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}    
+.top-bar{  
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    backdrop-filter: blur(10px);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 50px;
+    z-index: 999;
+    
+
+    
+}
+
+.role-box{
+  background-color: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  padding: 90px 60px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  width: 150px;
+  transition: all 0.3s ease;
+  margin: 0 40px;
+  
+}
+.role-box span{
+    
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.role-box i{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.role-box
+
+.role-box:hover {
+  background-color: rgba(255, 255, 255, 0.966);
+  transform: scale(1.03);
+}
